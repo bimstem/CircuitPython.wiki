@@ -39,9 +39,9 @@ led.direction = digitalio.Direction.OUTPUT
 
 while True:
     if light.value > 1000:
-        led.value = True   # LED aan bij veel licht
+        led.value = True   # LED aan bij weinig licht
     else:
-        led.value = False  # LED uit bij weinig licht
+        led.value = False  # LED uit bij veel licht
     sleep(1)
 ```
 </td>
