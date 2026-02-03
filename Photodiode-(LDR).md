@@ -18,8 +18,6 @@ Test eerst de gewenste waarden van je LDR
 ```python 
 import board
 import analogio
-import digitalio
-from time import sleep
 
 light = analogio.AnalogIn(board.GP28)
 
