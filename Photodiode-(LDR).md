@@ -18,11 +18,15 @@ Test eerst de gewenste waarden van je LDR
 ```python 
 import board
 import analogio
+from time import sleep
 
 light = analogio.AnalogIn(board.GP28)
 
+
 while True:
     print (light.value)
+    sleep(0.5)
+
 ```
 
 Vervolgens toepassen in code:
