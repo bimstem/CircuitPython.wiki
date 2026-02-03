@@ -41,7 +41,7 @@ led = digitalio.DigitalInOut(board.GP0)
 led.direction = digitalio.Direction.OUTPUT
 
 while True:
-    if light.value > 1000:
+    if light.value > 1000: # <- gewenste waarde
         led.value = True   # LED aan bij weinig licht
     else:
         led.value = False  # LED uit bij veel licht
