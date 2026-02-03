@@ -7,6 +7,7 @@ Een lichtgevoelige weerstand of LDR (Light Dependent Resistor) is een **weerstan
 * Weinig licht → hoge weerstand
 
 Je kan deze component dus als een **analoge input** gebruiken om bv. lichtintensiteit te meten.
+Hoewel een LDR vaak een lange en een korte poot heeft, is hij niet gepolariseerd. Het maakt dus niet uit hoe je hem aansluit: de LDR werkt in beide richtingen hetzelfde.
 
 ### **Voorbeeldcode (CircuitPython)**
 
