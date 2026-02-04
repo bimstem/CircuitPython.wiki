@@ -75,7 +75,7 @@ while True:
 ```
 </td>
 <td>
-<img width="349" height="540" alt="image" src="https://github.com/user-attachments/assets/667dd882-0505-4a54-9bab-dc102af0d708" />
+<img alt="image" src="https://github.com/user-attachments/assets/667dd882-0505-4a54-9bab-dc102af0d708" />
 </td>
 </tr>
 </table>
