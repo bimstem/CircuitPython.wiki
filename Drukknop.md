@@ -46,5 +46,48 @@ Zo weet de Pico dus betrouwbaar: 1 (TRUE) = knop los; 0 (FALSE) = knop ingedrukt
 
 
 ## **Voorbeeldcode (CircuitPython)**
+<table>
+ <tr>
+    <td>
+Test eerst de gewenste waarden van je LDR
+
+```python 
+import board
+import analogio
+from time import sleep
+
+light = analogio.AnalogIn(board.GP28)
+
+while True:
+    print (light.value)
+    sleep(0.5)
+
+```
+
+Vervolgens toepassen in code:
+
+```python 
+import board
+import analogio
+import digitalio
+from time import sleep
+
+light = analogio.AnalogIn(board.GP28)
+led = digitalio.DigitalInOut(board.GP0)
+led.direction = digitalio.Direction.OUTPUT
+
+while True:
+    if light.value > 1000: # <- gewenste waarde
+        led.value = True   # LED aan bij weinig licht
+    else:
+        led.value = False  # LED uit bij veel licht
+    sleep(1)
+```
+</td>
+<td>
+<img width="349" height="540" alt="image" src="https://github.com/user-attachments/assets/667dd882-0505-4a54-9bab-dc102af0d708" />
+</td>
+</tr>
+</table>
 
 
