@@ -60,9 +60,10 @@ import time
 led_0 = digitalio.DigitalInOut(board.GP0)
 led_0.direction = digitalio.Direction.OUTPUT
 
-# We stellen de pin en pin direction voor de Button in en activeren de pull-up
+# We stellen de pin en pin direction voor de Button in
 button = digitalio.DigitalInOut(board.GP1)
 button.direction = digitalio.Direction.INPUT
+# We activeren de pull-up
 button.pull = digitalio.Pull.UP
 
 # Laat de LED knipperen als de drukknop is ingedrukt
