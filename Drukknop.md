@@ -49,39 +49,29 @@ Zo weet de Pico dus betrouwbaar: 1 (TRUE) = knop los; 0 (FALSE) = knop ingedrukt
 <table>
  <tr>
     <td>
-Test eerst de gewenste waarden van je LDR
 
 ```python 
+# We importeren de nodige modules
 import board
-import analogio
-from time import sleep
-
-light = analogio.AnalogIn(board.GP28)
-
-while True:
-    print (light.value)
-    sleep(0.5)
-
-```
-
-Vervolgens toepassen in code:
-
-```python 
-import board
-import analogio
 import digitalio
-from time import sleep
+import time
 
-light = analogio.AnalogIn(board.GP28)
-led = digitalio.DigitalInOut(board.GP0)
-led.direction = digitalio.Direction.OUTPUT
+# We stellen de pin en pin direction voor de LED in
+led_0 = digitalio.DigitalInOut(board.GP0)
+led_0.direction = digitalio.Direction.OUTPUT
 
+# We stellen de pin en pin direction voor de Button in en activeren de pull-up
+button = digitalio.DigitalInOut(board.GP1)
+button.direction = digitalio.Direction.INPUT
+button.pull = digitalio.Pull.UP
+
+# Verander de status van de LED obv de drukknop 
 while True:
-    if light.value > 1000: # <- gewenste waarde
-        led.value = True   # LED aan bij weinig licht
-    else:
-        led.value = False  # LED uit bij veel licht
-    sleep(1)
+    if button.value == False:
+        led_0.value = True
+        time.sleep(1)
+        led_0.value = False
+        time.sleep(1)
 ```
 </td>
 <td>
