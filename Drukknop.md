@@ -39,7 +39,7 @@ De Pico kan niet zomaar “voelen” of een drukknop ingedrukt is.
 Om dat te kunnen meten moet er altijd een klein stroompje door de pin lopen. Dat doen we met een _pull-up_. 
 De pull-up verbindt de pin via een ingebouwde weerstand met 3,3 V. 
 * Zolang je niet op de knop drukt, loopt dat kleine stroompje → de Pico leest 1.
-* Druk je op de knop, dan wordt de pin verbonden met GND → het stroompje verdwijnt → de Pico leest 0.
+* Druk je op de knop, dan wordt de pin verbonden met GND → de spanning op de pin wordt 0 V → de Pico leest 0.
 
 Zo weet de Pico dus betrouwbaar: 1 (TRUE) = knop los; 0 (FALSE) = knop ingedrukt. 
 
