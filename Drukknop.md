@@ -65,7 +65,7 @@ button = digitalio.DigitalInOut(board.GP1)
 button.direction = digitalio.Direction.INPUT
 button.pull = digitalio.Pull.UP
 
-# Verander de status van de LED obv de drukknop 
+# Laat de LED knipperen als de drukknop is ingedrukt
 while True:
     if button.value == False:
         led_0.value = True
