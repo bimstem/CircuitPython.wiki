@@ -12,7 +12,7 @@ Hoewel een LDR vaak een lange en een korte poot heeft, is hij niet gepolariseerd
 
 ### **Voorbeeldcode (CircuitPython)**
 
-<table border="0">
+<table>
  <tr>
     <td>
 Test eerst de gewenste waarden van je LDR
